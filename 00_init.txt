@@ -1,0 +1,15 @@
+# 터미널 열어서 uv로 파이썬 설치
+uv python install 3.13.17
+
+# pyproject.tolm 생성
+uv init --bare --name data-collection --python 3.13.17
+
+# 파이썬 버전 고정
+uv python pin 3.13.17
+
+# 수업에서 사용할 패키지/모듈 추가
+uv add requests python-dotenv mysql-connector-python beautifulsoup4 selenium streamlit pandas
+uv add --dev ipykernel
+
+uv sync --locked
+-> 보험으로 락
